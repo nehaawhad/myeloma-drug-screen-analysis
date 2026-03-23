@@ -1,0 +1,13 @@
+drug_class,total_drugs,avg_ac50_uM,min_ac50_uM,combos_below_1uM,pct_below_1uM
+Cell cycle,41,7.0969,1.5e-05,1029,61.7
+Other,14,10.179,0.000174,255,46.2
+Physiological Homeostasis,41,10.7012,1.8e-05,697,42.7
+Cell homeostasis,218,12.698,1.3e-05,3596,41.6
+Transcription regulation,186,12.95,0.000111,2946,39.8
+DNA Replication,17,13.5972,1.1e-05,218,32.3
+Cell Growth,23,13.6366,2.1e-05,454,50.1
+Anti-microbial,172,13.7332,1.2e-05,3026,45.5
+Metabolism,192,14.0563,1.4e-05,2897,38.2
+Transporter,73,14.2426,0.000118,1188,41.7
+Cell signaling,775,15.672,2.5e-05,10113,33.0
+Cell Surface Protein,160,15.8503,0.000101,2250,36.4

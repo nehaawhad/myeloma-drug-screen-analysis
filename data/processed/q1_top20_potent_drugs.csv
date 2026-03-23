@@ -1,0 +1,21 @@
+drug_name,drug_class,median_ac50_uM,cell_lines_tested,cell_lines_below_1uM,pct_sensitive
+Cephalomannine,Cell cycle,0.0011,41,38,92.7
+Demecolcine,Cell cycle,0.0017,42,42,100.0
+Fimepinostat,Cell signaling,0.0024,43,39,90.7
+Podofilox,Cell cycle,0.0027,42,40,95.2
+NCGC00183434-01,Cell Growth,0.0034,39,34,87.2
+JK-184,Cell signaling,0.0035,42,39,92.9
+NVP-BGT226,Cell signaling,0.004,43,41,95.3
+NSC-319726,Transcription regulation,0.0041,42,40,95.2
+Echinomycin,Transcription regulation,0.0041,38,38,100.0
+Nocodazole,Cell cycle,0.0044,43,39,90.7
+Ombrabulin,Cell cycle,0.0046,42,41,97.6
+Carfilzomib,Cell homeostasis,0.0049,43,43,100.0
+Sapanisertib,Cell signaling,0.0054,43,35,81.4
+Lexibulin,Cell cycle,0.0056,43,43,100.0
+Bafilomycin A1,Metabolism,0.0064,43,31,72.1
+Vinflunine,Cell cycle,0.0068,39,31,79.5
+Parbendazole,Cell cycle,0.0072,43,38,88.4
+Disulfiram,Cell homeostasis,0.0075,42,39,92.9
+Oxymetazoline,Cell signaling,0.0076,37,34,91.9
+Torin-2,Cell signaling,0.0076,43,42,97.7

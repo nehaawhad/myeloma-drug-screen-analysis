@@ -1,0 +1,145 @@
+drug_name,drug_class,development_phase,general_indication,median_ac50_uM,cell_lines_below_1uM
+Cephalomannine,Cell cycle,Preclinical,Oncology,0.0011,38
+Demecolcine,Cell cycle,Approved,Oncology,0.0017,42
+Fimepinostat,Cell signaling,Phase II,Oncology,0.0024,39
+Podofilox,Cell cycle,Approved,Oncology,0.0027,40
+NCGC00183434-01,Cell Growth,Preclinical,,0.0034,34
+JK-184,Cell signaling,Preclinical,Oncology,0.0035,39
+NVP-BGT226,Cell signaling,Phase I/II,Oncology,0.004,41
+NSC-319726,Transcription regulation,Preclinical,Oncology,0.0041,40
+Echinomycin,Transcription regulation,Preclinical,Oncology,0.0041,38
+Nocodazole,Cell cycle,Not determined,Oncology,0.0044,39
+Ombrabulin,Cell cycle,Discontinued,Oncology,0.0046,41
+Carfilzomib,Cell homeostasis,Approved,Oncology,0.0049,43
+Sapanisertib,Cell signaling,Phase II,Oncology,0.0054,35
+Lexibulin,Cell cycle,Phase II,Oncology,0.0056,43
+Bafilomycin A1,Metabolism,Preclinical,Metabolic Disorders,0.0064,31
+Vinflunine,Cell cycle,Approved,Oncology,0.0068,31
+Parbendazole,Cell cycle,Not determined,Oncology,0.0072,38
+Disulfiram,Cell homeostasis,Approved,Metabolic Disorders,0.0075,39
+Oxymetazoline,Cell signaling,Approved,Neurological Disorders,0.0076,34
+Torin-2,Cell signaling,Preclinical,Oncology,0.0076,42
+AZD-8055,Cell signaling,Phase I,Oncology,0.0076,42
+Bortezomib,Cell homeostasis,Approved,Oncology,0.0084,42
+Vincristine,Cell cycle,Approved,Oncology,0.0087,40
+Cefoperazone sodium,Anti-microbial,Approved,,0.0093,33
+Marizomib,Cell homeostasis,Phase III,Oncology,0.0098,43
+Ibandronate,Metabolism,Approved,Metabolic Disorders,0.0101,34
+WYE-125132,Cell signaling,Preclinical,Oncology,0.0106,32
+GMX-1778,Metabolism,Phase I,Oncology,0.0115,30
+PKI-402,Cell signaling,Preclinical,Oncology,0.0126,41
+PIK-75,Cell signaling,Preclinical,Oncology,0.0145,43
+Oligomycin A,Metabolism,Preclinical,Metabolic Disorders,0.0147,23
+Mubritinib,Cell signaling,Discontinued,Oncology,0.0148,41
+Delanzomib,Cell homeostasis,Phase II,Oncology,0.0166,42
+Proscillaridin,Transporter,Approved,Metabolic Disorders,0.017,43
+beta-Sitosterol,Metabolism,Not determined,Metabolic Disorders,0.0189,29
+Sepantronium bromide,Cell homeostasis,Discontinued,Oncology,0.019,42
+Torin-1,Cell signaling,Preclinical,Oncology,0.0196,42
+Indibulin,Cell cycle,Phase I/II,Oncology,0.0198,38
+Romidepsin,Transcription regulation,Approved,Oncology,0.0203,43
+Fluocinolone acetonide,Cell signaling,Approved,Oncology,0.0204,31
+Daporinad,Metabolism,Phase III,Oncology,0.021,38
+Vinorelbine,Cell cycle,Approved,Oncology,0.0219,31
+G-Strophanthin,Cell Surface Protein,Preclinical,,0.022,43
+Leptomycin B,Transporter,Phase I,Oncology,0.0232,43
+Oxibendazole,Cell cycle,Phase III,Oncology,0.0235,42
+Dinaciclib,Cell signaling,Phase III,Oncology,0.0239,43
+Sapitinib,Cell signaling,Phase II,Oncology,0.0246,40
+Quisinostat,Transcription regulation,Phase II,Oncology,0.025,43
+Hesperidin,Cell homeostasis,Phase III,Metabolic Disorders,0.0255,31
+Omipalisib,Cell signaling,Phase I,Oncology,0.0259,40
+KX-01,Cell cycle,Phase III,Oncology,0.0263,41
+Brefeldin A,Cell homeostasis,Preclinical,Oncology,0.0263,36
+Bumetanide,Transporter,Approved,Oncology,0.0279,38
+PF-04691502,Cell signaling,Phase I,Oncology,0.0286,41
+PF-05212384,Cell signaling,preclinical,,0.0296,40
+L-NAME,Cell homeostasis,Phase II,Metabolic Disorders,0.0313,31
+Dactolisib,Cell signaling,Phase II,Oncology,0.0313,39
+BMS-754807,Cell signaling,Phase II,Oncology,0.0328,30
+Ramatroban,Cell signaling,Approved,Metabolic Disorders,0.0338,26
+Ganetespib,Cell homeostasis,Phase II,Oncology,0.0347,43
+Betanin,Physiological Homeostasis,,,0.0347,30
+Streptomycin sulfate,Anti-microbial,Approved,,0.0349,31
+Metronidazole,Anti-microbial,Approved,,0.0351,36
+Chlorothiazide,Transporter,Approved,Oncology,0.0353,34
+Pyrantel pamoate,Anti-microbial,Approved,,0.0353,28
+Ranolazine,Transporter,Approved,Analgesic Drug,0.0354,20
+GNE-477,Cell signaling,Preclinical,Oncology,0.036,42
+Atropine,Cell Surface Protein,Approved,,0.0367,26
+Acarbose,Cell homeostasis,Approved,Metabolic Disorders,0.0377,36
+Elacridar,Transporter,Phase I,Oncology,0.0381,29
+Monastrol,Cell cycle,Preclinical,Oncology,0.0385,42
+Tenofovir,Anti-microbial,Approved,,0.0406,30
+Alvespimycin,Cell homeostasis,Discontinued,Oncology,0.0414,40
+Actinomycin D,Transcription regulation,Approved,,0.043,39
+KI-16425,Cell signaling,Preclinical,Neurological Disorders,0.0438,31
+Apitolisib,Cell signaling,Phase II,Oncology,0.0453,40
+4-Demethylepipodophyllotoxin,Cell Growth,,,0.0466,42
+(+)-Usniacin,Cell Surface Protein,Preclinical,,0.0467,32
+Aminopterin,Metabolism,Phase II/III,Oncology,0.0484,36
+Hordenine,Anti-microbial,,,0.0489,24
+Vistusertib,Cell signaling,Phase II,Oncology,0.049,42
+Cefditoren pivoxil,Anti-microbial,Approved,,0.0529,23
+Naltrexone,Cell signaling,Approved,Analgesic Drug,0.0535,31
+Flunisolide,Transcription regulation,Approved,,0.0536,33
+Ixazomib citrate,Cell homeostasis,Approved,Oncology,0.0538,42
+CAY-10626,Cell signaling,Preclinical,Oncology,0.0541,35
+Pregnenolone,Transporter,Approved,Metabolic Disorders,0.0578,29
+Mesna disulfide,Cell Growth,Phase III,,0.0586,35
+WYE-687,Cell signaling,Preclinical,Oncology,0.0594,31
+Warfarin,Cell homeostasis,Approved,Metabolic Disorders,0.0594,33
+Dalcetrapib,Metabolism,Phase III,,0.0606,35
+Mirdametinib,Cell signaling,Phase II,Oncology,0.0607,31
+Cucurbitacin I,Transcription regulation,Preclinical,Oncology,0.0609,38
+Panobinostat,Transcription regulation,Approved,Oncology,0.061,43
+Lumacaftor,Transporter,Phase III,Metabolic Disorders,0.0611,43
+Cyprodime,Cell Surface Protein,Preclinical,,0.0615,28
+Methylrosaniline chloride,Cell signaling,Approved,Oncology,0.0617,41
+Thapsigargin,Cell signaling,Preclinical,,0.0617,39
+Tranylcypromine,Cell homeostasis,Approved,Metabolic Disorders,0.0631,27
+Didanosine,Anti-microbial,Approved,,0.0641,36
+Vapiprost hydrochloride,Cell Surface Protein,Phase III,,0.0644,34
+Scopolamine,Cell Surface Protein,Approved,,0.0658,28
+Vindesine sulfate,Cell Growth,Approved,,0.0663,39
+Clorsulon,Anti-microbial,Not determined,,0.0665,38
+IOX-2,Cell homeostasis,Preclinical,Metabolic Disorders,0.0668,25
+UNC-1215,Transcription regulation,Preclinical,Oncology,0.0668,29
+Aloin,Other,Preclinical,,0.0672,22
+Arecoline,Cell Surface Protein,Phase I,,0.0686,32
+Oprozomib,Cell homeostasis,Phase I/II,Oncology,0.071,41
+CGP-60474,Cell signaling,Preclinical,Oncology,0.0731,43
+FdCyd,Transcription regulation,Phase II,Oncology,0.0738,29
+Asaraldehyde,Physiological Homeostasis,Preclinical,,0.0749,27
+nor-Binaltorphimine,Cell Surface Protein,Preclinical,,0.0752,30
+Flavopiridol,Cell signaling,Phase II,Oncology,0.0775,43
+Sofosbuvir,Transcription regulation,Phase III,,0.0776,23
+Ciprofloxacin,Anti-microbial,Approved,,0.0776,33
+Cytarabine,Cell cycle,Approved,Oncology,0.0781,26
+Noscapine,Cell Growth,Approved,,0.0793,34
+Metenkephalin,Cell signaling,Preclinical,Neurological Disorders,0.0797,26
+Repaglinide,Cell homeostasis,Approved,Metabolic Disorders,0.0806,29
+Moroxydine,Anti-microbial,Approved,,0.0825,26
+Ixazomib,Cell homeostasis,Clinical,Oncology,0.0831,42
+Theophyllamine,Cell signaling,Approved,Neurological Disorders,0.0847,22
+Daunorubicin,Transcription regulation,Approved,Oncology,0.0851,43
+Yohimbine,Cell signaling,Approved,Neurological Disorders,0.0851,29
+Colchicine,Cell cycle,Approved,Oncology,0.0863,34
+Gatifloxacin,Anti-microbial,Approved,,0.0866,29
+Acadesine,Cell signaling,Phase I/II,Oncology,0.088,34
+7-Aminocephalosporanic acid,Anti-microbial,Preclinical,,0.0893,31
+BRL-15572,Cell Surface Protein,Preclinical,,0.0911,17
+Aspartame,Cell signaling,Approved,Metabolic Disorders,0.0911,33
+Alacepril,Cell homeostasis,Approved,Metabolic Disorders,0.0917,28
+Dacinostat,Transcription regulation,Discontinued,Oncology,0.092,43
+Manidipine,Transporter,Approved,Metabolic Disorders,0.0926,24
+Limonin,Anti-microbial,Preclinical,,0.0936,26
+Phenylephrine,Cell signaling,Approved,Neurological Disorders,0.0936,23
+VU0357121,Cell signaling,Preclinical,Neurological Disorders,0.0951,28
+NVP-AUY922,Cell homeostasis,Phase II,Oncology,0.0954,39
+Trametinib,Cell signaling,Approved,Oncology,0.0964,31
+Clofarabine,Metabolism,Approved,Oncology,0.0967,34
+Orphenadrine hydrochloride,Cell Surface Protein,Approved,,0.0979,21
+Uridine triacetate,Metabolism,Approved,Oncology,0.0983,24
+Prednisone,Cell signaling,Approved,Oncology,0.0992,31
+Nicorandil,Cell Surface Protein,Approved,,0.0992,25

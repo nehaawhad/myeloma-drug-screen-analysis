@@ -1,0 +1,20 @@
+# Raw data files (too large for GitHub)
+data/raw/
+
+# Large processed CSV files
+data/processed/ac50_long_uM.csv
+data/processed/ac50_merged.csv
+data/processed/ac50_matrix_uM.csv
+data/processed/ac50_clustered.csv
+
+# Database file
+data/processed/*.db
+
+# Python cache
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.pyo
+
+# Power BI source file (too large)
+dashboard/*.pbix
